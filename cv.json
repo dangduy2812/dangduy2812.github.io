@@ -380,8 +380,8 @@
         "vi": "Dự án"
       },
       "subtitle": {
-        "en": "Embedded firmware, ADAS / AI and C++ software",
-        "vi": "Firmware nhúng, ADAS / AI và phần mềm C++"
+        "en": "Embedded firmware, ADAS / AI and C++ software. The C++ projects were built at FPT with a mentor.",
+        "vi": "Firmware nhúng, ADAS / AI và phần mềm C++. Các dự án C++ thực hiện tại FPT cùng mentor."
       },
       "items": [
         {
@@ -434,7 +434,8 @@
           },
           "tech": "C++17, STL (list, unordered_map, map, set, stack, queue), CMake, MVC",
           "tags": [
-            "2025"
+            "2025",
+            "FPT"
           ],
           "repo": "https://github.com/dangduy2812/cpp-music-player"
         },
@@ -447,7 +448,8 @@
           },
           "tech": "C++17, OOP, enum state machine, binary file I/O",
           "tags": [
-            "2025"
+            "2025",
+            "FPT"
           ],
           "repo": "https://github.com/dangduy2812/Driving_Assistant_Project"
         },
@@ -460,7 +462,8 @@
           },
           "tech": "C++17, Polymorphism, Templates, Lambdas, File I/O",
           "tags": [
-            "2025"
+            "2025",
+            "FPT"
           ],
           "repo": "https://github.com/dangduy2812/App-system-infotainment-"
         },
@@ -512,7 +515,7 @@
         },
         {
           "name": "Car Management App",
-          "tech": "C++ OOP",
+          "tech": "C++ OOP · FPT",
           "desc": {
             "en": "Showroom app with a Vehicle hierarchy (BMW, Porsche, Vinfast)",
             "vi": "Quản lý showroom với cây kế thừa Vehicle (BMW, Porsche, Vinfast)"
@@ -521,7 +524,7 @@
         },
         {
           "name": "Transport Manager",
-          "tech": "C++",
+          "tech": "C++ · FPT",
           "desc": {
             "en": "Bus, truck and taxi fares, revenue and cost",
             "vi": "Tính cước, doanh thu, chi phí xe buýt, xe tải, taxi"
@@ -530,7 +533,7 @@
         },
         {
           "name": "DateTimeUtils",
-          "tech": "C++",
+          "tech": "C++ · FPT",
           "desc": {
             "en": "Date/time validation, 12h/24h display, UTC offset conversion",
             "vi": "Kiểm tra ngày giờ, hiển thị 12h/24h, đổi múi giờ UTC"
