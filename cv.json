@@ -35,8 +35,8 @@
         "vi": "Giới thiệu"
       },
       "text": {
-        "en": "Embedded / IoT engineer with a degree in Automation and Control Engineering (Ton Duc Thang University). Trained and worked at FPT Software (Oct 2025 - Jun 2026), where I wrote bare-metal drivers and a UART bootloader for NXP S32K144.",
-        "vi": "Kỹ sư Nhúng / IoT, tốt nghiệp Kỹ thuật Điều khiển và Tự động hóa (ĐH Tôn Đức Thắng). Được đào tạo và làm việc tại FPT Software (10/2025 - 06/2026), nơi tôi viết driver bare-metal và bootloader UART cho NXP S32K144."
+        "en": "Embedded / IoT engineer with a degree in Automation and Control Engineering (Ton Duc Thang University). At FPT Software (Oct 2025 - Jun 2026) I wrote bare-metal drivers and a UART bootloader for NXP S32K144. I also work on ADAS: camera-based vehicle control, obstacle avoidance and machine learning.",
+        "vi": "Kỹ sư Nhúng / IoT, tốt nghiệp Kỹ thuật Điều khiển và Tự động hóa (ĐH Tôn Đức Thắng). Tại FPT Software (10/2025 - 06/2026), tôi viết driver bare-metal và bootloader UART cho NXP S32K144. Tôi còn làm về ADAS: điều khiển xe bằng camera, tránh vật cản và machine learning."
       }
     },
     "experience": {
@@ -59,8 +59,8 @@
           "current": false,
           "points": [
             {
-              "en": "During Embedded C training at FPT: wrote bare-metal drivers and a UART firmware-update bootloader on NXP S32K144 (ARM Cortex-M4)",
-              "vi": "Trong chương trình đào tạo Embedded C tại FPT: viết driver bare-metal và bootloader cập nhật firmware qua UART trên NXP S32K144 (ARM Cortex-M4)"
+              "en": "Wrote bare-metal drivers and a UART firmware-update bootloader on NXP S32K144 (ARM Cortex-M4)",
+              "vi": "Viết driver bare-metal và bootloader cập nhật firmware qua UART trên NXP S32K144 (ARM Cortex-M4)"
             }
           ]
         },
@@ -221,7 +221,9 @@
           },
           "items": [
             "Python (automation scripts, data parsing)",
-            "OpenCV"
+            "OpenCV",
+            "Image processing",
+            "Machine learning, reinforcement learning"
           ]
         },
         {
@@ -378,8 +380,8 @@
         "vi": "Dự án"
       },
       "subtitle": {
-        "en": "Mostly built at FPT: FPT Software training and FUNiX (FPT Education) courses",
-        "vi": "Phần lớn thực hiện tại FPT: đào tạo ở FPT Software và các khóa học FUNiX (FPT Education)"
+        "en": "Embedded firmware, ADAS / AI and C++ software",
+        "vi": "Firmware nhúng, ADAS / AI và phần mềm C++"
       },
       "items": [
         {
@@ -392,9 +394,22 @@
           "tech": "C, ARM Cortex-M4, S32K144, LPUART interrupts, FTFC flash, LPIT, S-record",
           "tags": [
             "2026",
-            "FPT Software training"
+            "FPT Software"
           ],
           "repo": "https://github.com/dangduy2812/s32k144-uart-bootloader"
+        },
+        {
+          "id": "adas",
+          "name": "ADAS: Camera-Based Vehicle Control",
+          "desc": {
+            "en": "Driver-assistance system for an autonomous vehicle: the camera signal is sent to a laptop, which processes the images, detects obstacles and controls the vehicle to avoid them. Applies machine learning and reinforcement learning (AI/RL).",
+            "vi": "Hệ thống hỗ trợ lái cho xe tự hành: tín hiệu camera truyền sang laptop để xử lý ảnh, phát hiện vật cản và điều khiển xe tránh vật cản. Ứng dụng machine learning và học tăng cường (AI/RL)."
+          },
+          "tech": "Image processing, Camera streaming, Obstacle avoidance, Machine learning, Reinforcement learning",
+          "tags": [
+            "ADAS",
+            "AI / RL"
+          ]
         },
         {
           "id": "eink-ble",
@@ -419,8 +434,7 @@
           },
           "tech": "C++17, STL (list, unordered_map, map, set, stack, queue), CMake, MVC",
           "tags": [
-            "2025",
-            "FPT Software training"
+            "2025"
           ],
           "repo": "https://github.com/dangduy2812/cpp-music-player"
         },
@@ -433,8 +447,7 @@
           },
           "tech": "C++17, OOP, enum state machine, binary file I/O",
           "tags": [
-            "2025",
-            "FUNiX (FPT Education)"
+            "2025"
           ],
           "repo": "https://github.com/dangduy2812/Driving_Assistant_Project"
         },
@@ -447,8 +460,7 @@
           },
           "tech": "C++17, Polymorphism, Templates, Lambdas, File I/O",
           "tags": [
-            "2025",
-            "FUNiX (FPT Education)"
+            "2025"
           ],
           "repo": "https://github.com/dangduy2812/App-system-infotainment-"
         },
@@ -461,8 +473,7 @@
           },
           "tech": "Microcontroller, Servo, Sensors, IoT, Node-RED, Google Sheets",
           "tags": [
-            "2021",
-            "Study"
+            "2021"
           ]
         }
       ]
@@ -501,7 +512,7 @@
         },
         {
           "name": "Car Management App",
-          "tech": "C++ OOP · FUNiX (FPT)",
+          "tech": "C++ OOP",
           "desc": {
             "en": "Showroom app with a Vehicle hierarchy (BMW, Porsche, Vinfast)",
             "vi": "Quản lý showroom với cây kế thừa Vehicle (BMW, Porsche, Vinfast)"
@@ -510,7 +521,7 @@
         },
         {
           "name": "Transport Manager",
-          "tech": "C++ · FUNiX (FPT)",
+          "tech": "C++",
           "desc": {
             "en": "Bus, truck and taxi fares, revenue and cost",
             "vi": "Tính cước, doanh thu, chi phí xe buýt, xe tải, taxi"
@@ -519,7 +530,7 @@
         },
         {
           "name": "DateTimeUtils",
-          "tech": "C++ · FUNiX (FPT)",
+          "tech": "C++",
           "desc": {
             "en": "Date/time validation, 12h/24h display, UTC offset conversion",
             "vi": "Kiểm tra ngày giờ, hiển thị 12h/24h, đổi múi giờ UTC"
