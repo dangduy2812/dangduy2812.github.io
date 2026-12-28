@@ -35,8 +35,8 @@
         "vi": "Giới thiệu"
       },
       "text": {
-        "en": "Automation and Control Engineering graduate from Ton Duc Thang University, seeking an Embedded / IoT role. Most recently a Software Engineer at FPT Software (Oct 2025 - Jun 2026). Projects include a UART bootloader on NXP S32K144 during FPT training, a personal BLE e-ink display and an IoT solar tracker. Currently pursuing a Master's degree with a research focus on Edge AI for drones.",
-        "vi": "Tốt nghiệp Kỹ thuật Điều khiển và Tự động hóa tại ĐH Tôn Đức Thắng, định hướng Nhúng / IoT. Gần nhất là Software Engineer tại FPT Software (10/2025 - 06/2026). Đã làm bootloader UART trên NXP S32K144 trong chương trình đào tạo tại FPT, dự án cá nhân với màn hình e-ink BLE và hệ thống theo dõi pin mặt trời có kết nối IoT. Đang học Thạc sĩ, hướng nghiên cứu Edge AI cho drone."
+        "en": "Embedded / IoT engineer with a degree in Automation and Control Engineering (Ton Duc Thang University). Trained and worked at FPT Software (Oct 2025 - Jun 2026), where I wrote bare-metal drivers and a UART bootloader for NXP S32K144.",
+        "vi": "Kỹ sư Nhúng / IoT, tốt nghiệp Kỹ thuật Điều khiển và Tự động hóa (ĐH Tôn Đức Thắng). Được đào tạo và làm việc tại FPT Software (10/2025 - 06/2026), nơi tôi viết driver bare-metal và bootloader UART cho NXP S32K144."
       }
     },
     "experience": {
@@ -155,27 +155,6 @@
             "vi": "Đại học Tôn Đức Thắng"
           },
           "date": {
-            "en": "Dec 2026 - Present",
-            "vi": "12/2026 - Hiện tại"
-          },
-          "current": true,
-          "points": [
-            {
-              "en": "Master's student (in progress) — Control Engineering and Automation",
-              "vi": "Học viên cao học (đang theo học) — Kỹ thuật Điều khiển và Tự động hóa"
-            },
-            {
-              "en": "Research focus: Edge AI on embedded systems for drones",
-              "vi": "Hướng nghiên cứu: AI biên (Edge AI) trên hệ thống nhúng cho drone"
-            }
-          ]
-        },
-        {
-          "org": {
-            "en": "Ton Duc Thang University",
-            "vi": "Đại học Tôn Đức Thắng"
-          },
-          "date": {
             "en": "Aug 2018 - Apr 2023",
             "vi": "08/2018 - 04/2023"
           },
@@ -192,23 +171,6 @@
             {
               "en": "Thesis: flyback converter design & simulation (MATLAB/Simulink)",
               "vi": "Đồ án: thiết kế & mô phỏng mạch flyback (MATLAB/Simulink)"
-            }
-          ]
-        },
-        {
-          "org": {
-            "en": "Tra Vinh University",
-            "vi": "Đại học Trà Vinh"
-          },
-          "date": {
-            "en": "2023 - 2026",
-            "vi": "2023 - 2026"
-          },
-          "current": false,
-          "points": [
-            {
-              "en": "Bachelor of Law (second degree, distance learning) — Excellent",
-              "vi": "Cử nhân Luật (văn bằng 2, đào tạo từ xa) — Xuất sắc"
             }
           ]
         }
@@ -280,45 +242,7 @@
             "English: IELTS 6.0 (B2)"
           ]
         }
-      ],
-      "soft": {
-        "label": {
-          "en": "Soft Skills",
-          "vi": "Kỹ năng mềm"
-        },
-        "items": [
-          {
-            "title": {
-              "en": "Self-learning & Adaptability",
-              "vi": "Tự học & Thích nghi"
-            },
-            "text": {
-              "en": "Learns through personal projects in embedded systems and IoT.",
-              "vi": "Tự học qua các dự án cá nhân về nhúng và IoT."
-            }
-          },
-          {
-            "title": {
-              "en": "Problem-solving",
-              "vi": "Giải quyết vấn đề"
-            },
-            "text": {
-              "en": "Debugs device communication and firmware in embedded projects.",
-              "vi": "Kiểm tra lỗi giao tiếp thiết bị và firmware trong các dự án nhúng."
-            }
-          },
-          {
-            "title": {
-              "en": "Clear Communication",
-              "vi": "Giao tiếp rõ ràng"
-            },
-            "text": {
-              "en": "Discusses technical work with colleagues and clients.",
-              "vi": "Trao đổi công việc kỹ thuật với đồng nghiệp và khách hàng."
-            }
-          }
-        ]
-      }
+      ]
     },
     "interests": {
       "enabled": true,
@@ -327,16 +251,6 @@
         "vi": "Sở thích"
       },
       "items": [
-        {
-          "label": {
-            "en": "Small things, made by hand",
-            "vi": "Những món đồ tự tay làm"
-          },
-          "desc": {
-            "en": "I like finding out how a device works, then adding a small twist to make it more useful. A quick idea has a habit of turning into a few components and another look at the datasheet.",
-            "vi": "Hay tò mò xem một món đồ hoạt động ra sao, rồi thử làm nó hữu ích hơn một chút. Một ý tưởng nhỏ thường kéo theo vài linh kiện và thêm một lần đọc datasheet."
-          }
-        },
         {
           "label": {
             "en": "Music to my own taste",
@@ -355,41 +269,11 @@
               }
             }
           ]
-        },
-        {
-          "icon": "ic-hotairballoon",
-          "label": {
-            "en": "Gym",
-            "vi": "Gym"
-          }
-        },
-        {
-          "icon": "ic-strategy",
-          "label": {
-            "en": "Running",
-            "vi": "Chạy bộ"
-          }
-        },
-        {
-          "icon": "ic-book-open",
-          "label": {
-            "en": "Traveling",
-            "vi": "Du lịch"
-          }
         }
       ]
     },
     "publications": {
-      "enabled": true,
-      "title": {
-        "en": "Writing & Research",
-        "vi": "Bài viết & Nghiên cứu"
-      },
-      "status": "coming-soon",
-      "text": {
-        "en": "Project notes and research articles will be added here as they are completed.",
-        "vi": "Các bài viết từ dự án và quá trình nghiên cứu sẽ được cập nhật tại đây khi hoàn thiện."
-      }
+      "enabled": false
     },
     "certificates": {
       "enabled": true,
@@ -398,8 +282,8 @@
         "vi": "Bằng cấp & Chứng chỉ"
       },
       "subtitle": {
-        "en": "University degrees are shown with personal details masked, together with their transcripts (View score). Course and language certificates can be viewed or downloaded. Originals are available for verification at interview.",
-        "vi": "Bằng đại học hiển thị đã che thông tin cá nhân, kèm bảng điểm (Xem bảng điểm). Chứng chỉ khóa học và ngoại ngữ có thể xem hoặc tải. Bản gốc đối chiếu khi phỏng vấn."
+        "en": "Personal details are masked. Originals are available at interview.",
+        "vi": "Đã che thông tin cá nhân. Bản gốc đối chiếu khi phỏng vấn."
       },
       "groups": [
         {
@@ -440,38 +324,6 @@
                   "profile/cert-previews/tdtu-transcript-2023-2.jpg"
                 ]
               }
-            },
-            {
-              "name": {
-                "en": "Bachelor of Law — Tra Vinh University",
-                "vi": "Bằng Cử nhân Luật — Đại học Trà Vinh"
-              },
-              "desc": {
-                "en": "Tra Vinh University — Excellent, awarded 27 Feb 2026",
-                "vi": "ĐH Trà Vinh — Cử nhân Luật, Xuất sắc, cấp ngày 27/02/2026"
-              },
-              "id": "tvu-law-degree-2026",
-              "thumbnail": "profile/cert-previews/tvu-law-degree-2026-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/tvu-law-degree-2026-1.jpg"
-              ],
-              "masked": true,
-              "score": {
-                "name": {
-                  "en": "Academic Transcript — Bachelor of Law",
-                  "vi": "Bảng điểm — Cử nhân Luật"
-                },
-                "desc": {
-                  "en": "Course names and grades only (abridged transcript)",
-                  "vi": "Bản trích lược chỉ gồm tên môn học và điểm"
-                },
-                "masked": true,
-                "id": "tvu-law-transcript-2026",
-                "thumbnail": "profile/cert-previews/tvu-law-transcript-2026-thumb.jpg",
-                "pages": [
-                  "profile/cert-previews/tvu-law-transcript-2026-1.jpg"
-                ]
-              }
             }
           ]
         },
@@ -482,19 +334,6 @@
           },
           "items": [
             {
-              "name": "VSTEP Level 4 (B2) — 6.5/10",
-              "desc": {
-                "en": "Van Lang University — Sep 2026 (L 7.0 · R 5.5 · S 7.5 · W 5.0)",
-                "vi": "ĐH Văn Lang — 09/2026 (Nghe 7.0 · Đọc 5.5 · Nói 7.5 · Viết 5.0)"
-              },
-              "id": "vstep-b2-vanlang-2026",
-              "thumbnail": "profile/cert-previews/vstep-b2-vanlang-2026-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/vstep-b2-vanlang-2026-1.jpg"
-              ],
-              "masked": true
-            },
-            {
               "name": "IELTS Academic 6.0 (B2)",
               "desc": {
                 "en": "British Council / IDP — Jun 2022",
@@ -504,53 +343,6 @@
               "thumbnail": "profile/cert-previews/ielts-academic-6.0-2022-thumb.jpg",
               "pages": [
                 "profile/cert-previews/ielts-academic-6.0-2022-1.jpg"
-              ],
-              "masked": true
-            }
-          ]
-        },
-        {
-          "title": {
-            "en": "IT & Office",
-            "vi": "Tin học"
-          },
-          "items": [
-            {
-              "name": "MOS Excel 2016",
-              "desc": {
-                "en": "Microsoft Office Specialist — Jan 2020",
-                "vi": "Microsoft Office Specialist — 01/2020"
-              },
-              "id": "mos-excel-2016",
-              "thumbnail": "profile/cert-previews/mos-excel-2016-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/mos-excel-2016-1.jpg"
-              ],
-              "masked": true
-            },
-            {
-              "name": "MOS PowerPoint 2016",
-              "desc": {
-                "en": "Microsoft Office Specialist — Jul 2020",
-                "vi": "Microsoft Office Specialist — 07/2020"
-              },
-              "id": "mos-powerpoint-2016",
-              "thumbnail": "profile/cert-previews/mos-powerpoint-2016-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/mos-powerpoint-2016-1.jpg"
-              ],
-              "masked": true
-            },
-            {
-              "name": "MOS Word 2010",
-              "desc": {
-                "en": "Microsoft Office Specialist — Jun 2019",
-                "vi": "Microsoft Office Specialist — 06/2019"
-              },
-              "id": "mos-word-2010",
-              "thumbnail": "profile/cert-previews/mos-word-2010-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/mos-word-2010-1.jpg"
               ],
               "masked": true
             }
@@ -574,157 +366,6 @@
                 "profile/cert-previews/fpt-ai-augmented-engineer-2025-1.jpg"
               ],
               "downloadUrl": "profile/certs/fpt-ai-augmented-engineer-2025.pdf"
-            },
-            {
-              "name": "Leading with Generative AI",
-              "desc": {
-                "en": "Harvard Business Impact × FPT Software — Oct 2025",
-                "vi": "Harvard Business Impact × FPT Software — 10/2025"
-              },
-              "id": "hbi-leading-with-generative-ai-2025",
-              "thumbnail": "profile/cert-previews/hbi-leading-with-generative-ai-2025-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/hbi-leading-with-generative-ai-2025-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/hbi-leading-with-generative-ai-2025.pdf"
-            },
-            {
-              "name": "AI Pair Programming with GitHub Copilot",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-ai-pair-programming-copilot",
-              "thumbnail": "profile/cert-previews/linkedin-ai-pair-programming-copilot-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-ai-pair-programming-copilot-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-ai-pair-programming-copilot.pdf"
-            },
-            {
-              "name": "Accelerate Development with AI and Cursor",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-ai-development-cursor",
-              "thumbnail": "profile/cert-previews/linkedin-ai-development-cursor-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-ai-development-cursor-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-ai-development-cursor.pdf"
-            },
-            {
-              "name": "Using AI in the Design to Full-Stack Development Life Cycle",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-ai-design-to-fullstack",
-              "thumbnail": "profile/cert-previews/linkedin-ai-design-to-fullstack-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-ai-design-to-fullstack-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-ai-design-to-fullstack.pdf"
-            },
-            {
-              "name": "Introduction to AI Agents",
-              "desc": {
-                "en": "DataCamp — Oct 2025",
-                "vi": "DataCamp — 10/2025"
-              },
-              "id": "datacamp-intro-to-ai-agents",
-              "thumbnail": "profile/cert-previews/datacamp-intro-to-ai-agents-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/datacamp-intro-to-ai-agents-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/datacamp-intro-to-ai-agents.pdf"
-            },
-            {
-              "name": "Understanding Prompt Engineering",
-              "desc": {
-                "en": "DataCamp — Oct 2025",
-                "vi": "DataCamp — 10/2025"
-              },
-              "id": "datacamp-prompt-engineering",
-              "thumbnail": "profile/cert-previews/datacamp-prompt-engineering-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/datacamp-prompt-engineering-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/datacamp-prompt-engineering.pdf"
-            },
-            {
-              "name": "Understanding ChatGPT",
-              "desc": {
-                "en": "DataCamp — Oct 2025",
-                "vi": "DataCamp — 10/2025"
-              },
-              "id": "datacamp-understanding-chatgpt",
-              "thumbnail": "profile/cert-previews/datacamp-understanding-chatgpt-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/datacamp-understanding-chatgpt-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/datacamp-understanding-chatgpt.pdf"
-            }
-          ]
-        },
-        {
-          "title": {
-            "en": "Software process",
-            "vi": "Quy trình phần mềm"
-          },
-          "items": [
-            {
-              "name": "Agile Software Development: Scrum for Developers",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-scrum-for-developers",
-              "thumbnail": "profile/cert-previews/linkedin-scrum-for-developers-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-scrum-for-developers-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-scrum-for-developers.pdf"
-            },
-            {
-              "name": "Agile Teams in the Age of AI",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-agile-teams-age-of-ai",
-              "thumbnail": "profile/cert-previews/linkedin-agile-teams-age-of-ai-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-agile-teams-age-of-ai-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-agile-teams-age-of-ai.pdf"
-            },
-            {
-              "name": "DevOps Foundations",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-devops-foundations",
-              "thumbnail": "profile/cert-previews/linkedin-devops-foundations-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-devops-foundations-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-devops-foundations.pdf"
-            },
-            {
-              "name": "8 Git Commands You Should Know",
-              "desc": {
-                "en": "LinkedIn Learning — Oct 2025",
-                "vi": "LinkedIn Learning — 10/2025"
-              },
-              "id": "linkedin-git-commands",
-              "thumbnail": "profile/cert-previews/linkedin-git-commands-thumb.jpg",
-              "pages": [
-                "profile/cert-previews/linkedin-git-commands-1.jpg"
-              ],
-              "downloadUrl": "profile/certs/linkedin-git-commands.pdf"
             }
           ]
         }
@@ -737,10 +378,24 @@
         "vi": "Dự án"
       },
       "subtitle": {
-        "en": "Personal, study and work projects",
-        "vi": "Dự án cá nhân, học tập và công việc"
+        "en": "Mostly built at FPT: FPT Software training and FUNiX (FPT Education) courses",
+        "vi": "Phần lớn thực hiện tại FPT: đào tạo ở FPT Software và các khóa học FUNiX (FPT Education)"
       },
       "items": [
+        {
+          "id": "s32k-bootloader",
+          "name": "UART Bootloader for NXP S32K144",
+          "desc": {
+            "en": "Bare-metal bootloader in C for the S32K144 EVB (ARM Cortex-M4): receives firmware as S-record lines over interrupt-driven LPUART, verifies each record checksum, stages the image in a separate flash region and only then copies it over the application, sets a valid flag and jumps to the app via VTOR/MSP. Includes a host protocol with ACK/NACK, heartbeat and timeout.",
+            "vi": "Bootloader bare-metal viết bằng C cho kit S32K144 EVB (ARM Cortex-M4): nhận firmware dạng S-record qua LPUART dùng ngắt, kiểm tra checksum từng dòng, ghi vào vùng flash tạm rồi mới chép đè ứng dụng, đặt cờ hợp lệ và nhảy sang ứng dụng qua VTOR/MSP. Có giao thức với máy tính gồm ACK/NACK, heartbeat và timeout."
+          },
+          "tech": "C, ARM Cortex-M4, S32K144, LPUART interrupts, FTFC flash, LPIT, S-record",
+          "tags": [
+            "2026",
+            "FPT Software training"
+          ],
+          "repo": "https://github.com/dangduy2812/s32k144-uart-bootloader"
+        },
         {
           "id": "eink-ble",
           "name": "BLE E-ink Desk Display (Reverse Engineering)",
@@ -753,64 +408,7 @@
             "2026",
             "Personal"
           ],
-          "imageSlot": {
-            "title": {
-              "en": "BLE e-ink device",
-              "vi": "Thiết bị e-ink BLE"
-            },
-            "kind": {
-              "en": "Device photo",
-              "vi": "Ảnh thiết bị"
-            }
-          },
           "repo": "https://github.com/dangduy2812/eink-ble-clock"
-        },
-        {
-          "id": "s32k-bootloader",
-          "name": "UART Bootloader for NXP S32K144",
-          "desc": {
-            "en": "Bare-metal bootloader in C for the S32K144 EVB (ARM Cortex-M4): receives firmware as S-record lines over interrupt-driven LPUART, verifies each record checksum, stages the image in a separate flash region and only then copies it over the application, sets a valid flag and jumps to the app via VTOR/MSP. Includes a host protocol with ACK/NACK, heartbeat and timeout.",
-            "vi": "Bootloader bare-metal viết bằng C cho kit S32K144 EVB (ARM Cortex-M4): nhận firmware dạng S-record qua LPUART dùng ngắt, kiểm tra checksum từng dòng, ghi vào vùng flash tạm rồi mới chép đè ứng dụng, đặt cờ hợp lệ và nhảy sang ứng dụng qua VTOR/MSP. Có giao thức với máy tính gồm ACK/NACK, heartbeat và timeout."
-          },
-          "tech": "C, ARM Cortex-M4, S32K144, LPUART interrupts, FTFC flash, LPIT, S-record",
-          "tags": [
-            "2026",
-            "FPT training"
-          ],
-          "imageSlot": {
-            "title": {
-              "en": "NXP S32K144 bootloader",
-              "vi": "Bootloader NXP S32K144"
-            },
-            "kind": {
-              "en": "Board and firmware update",
-              "vi": "Kit và quá trình nạp firmware"
-            }
-          },
-          "repo": "https://github.com/dangduy2812/s32k144-uart-bootloader"
-        },
-        {
-          "id": "solar-tracker",
-          "name": "Solar Tracking Monitoring & Control System",
-          "desc": {
-            "en": "Microcontroller-based system that tracks the sun with servo motors and light-direction sensors, and logs IoT data to cloud tools.",
-            "vi": "Hệ thống vi điều khiển tự xoay pin mặt trời theo hướng sáng bằng servo và cảm biến, gửi dữ liệu IoT lên cloud."
-          },
-          "tech": "Microcontroller, Servo, Sensors, IoT, Node-RED, Google Sheets",
-          "tags": [
-            "2021",
-            "Study"
-          ],
-          "imageSlot": {
-            "title": {
-              "en": "IoT solar tracker",
-              "vi": "Mô hình theo dõi pin mặt trời"
-            },
-            "kind": {
-              "en": "Prototype photo",
-              "vi": "Ảnh mô hình"
-            }
-          }
         },
         {
           "id": "music-player",
@@ -822,18 +420,8 @@
           "tech": "C++17, STL (list, unordered_map, map, set, stack, queue), CMake, MVC",
           "tags": [
             "2025",
-            "Study"
+            "FPT Software training"
           ],
-          "imageSlot": {
-            "title": {
-              "en": "C++ music player",
-              "vi": "Trình phát nhạc C++"
-            },
-            "kind": {
-              "en": "Application screenshot",
-              "vi": "Giao diện chương trình"
-            }
-          },
           "repo": "https://github.com/dangduy2812/cpp-music-player"
         },
         {
@@ -846,18 +434,8 @@
           "tech": "C++17, OOP, enum state machine, binary file I/O",
           "tags": [
             "2025",
-            "Study"
+            "FUNiX (FPT Education)"
           ],
-          "imageSlot": {
-            "title": {
-              "en": "Driving assistant simulation",
-              "vi": "Mô phỏng hỗ trợ lái xe"
-            },
-            "kind": {
-              "en": "Application screenshot",
-              "vi": "Giao diện chương trình"
-            }
-          },
           "repo": "https://github.com/dangduy2812/Driving_Assistant_Project"
         },
         {
@@ -870,19 +448,22 @@
           "tech": "C++17, Polymorphism, Templates, Lambdas, File I/O",
           "tags": [
             "2025",
-            "Study"
+            "FUNiX (FPT Education)"
           ],
-          "imageSlot": {
-            "title": {
-              "en": "Vehicle settings",
-              "vi": "Cài đặt hệ thống trên xe"
-            },
-            "kind": {
-              "en": "Application screenshot",
-              "vi": "Giao diện chương trình"
-            }
-          },
           "repo": "https://github.com/dangduy2812/App-system-infotainment-"
+        },
+        {
+          "id": "solar-tracker",
+          "name": "Solar Tracking Monitoring & Control System",
+          "desc": {
+            "en": "Microcontroller-based system that tracks the sun with servo motors and light-direction sensors, and logs IoT data to cloud tools.",
+            "vi": "Hệ thống vi điều khiển tự xoay pin mặt trời theo hướng sáng bằng servo và cảm biến, gửi dữ liệu IoT lên cloud."
+          },
+          "tech": "Microcontroller, Servo, Sensors, IoT, Node-RED, Google Sheets",
+          "tags": [
+            "2021",
+            "Study"
+          ]
         }
       ]
     },
@@ -920,7 +501,7 @@
         },
         {
           "name": "Car Management App",
-          "tech": "C++ OOP",
+          "tech": "C++ OOP · FUNiX (FPT)",
           "desc": {
             "en": "Showroom app with a Vehicle hierarchy (BMW, Porsche, Vinfast)",
             "vi": "Quản lý showroom với cây kế thừa Vehicle (BMW, Porsche, Vinfast)"
@@ -929,7 +510,7 @@
         },
         {
           "name": "Transport Manager",
-          "tech": "C++",
+          "tech": "C++ · FUNiX (FPT)",
           "desc": {
             "en": "Bus, truck and taxi fares, revenue and cost",
             "vi": "Tính cước, doanh thu, chi phí xe buýt, xe tải, taxi"
@@ -938,7 +519,7 @@
         },
         {
           "name": "DateTimeUtils",
-          "tech": "C++",
+          "tech": "C++ · FUNiX (FPT)",
           "desc": {
             "en": "Date/time validation, 12h/24h display, UTC offset conversion",
             "vi": "Kiểm tra ngày giờ, hiển thị 12h/24h, đổi múi giờ UTC"
@@ -948,66 +529,7 @@
       ]
     },
     "tools": {
-      "enabled": true,
-      "title": {
-        "en": "Small DIY corner",
-        "vi": "Góc DIY nho nhỏ"
-      },
-      "subtitle": {
-        "en": "A few small things I build for fun: browser tools for tinkering with ESP32, ARM boards and BLE gadgets.",
-        "vi": "Một vài thú vui nho nhỏ của tôi trong DIY: công cụ chạy trên trình duyệt để vọc ESP32, kit ARM và thiết bị BLE."
-      },
-      "page": "tools.html",
-      "items": [
-        {
-          "id": "dns",
-          "badge": "DNS",
-          "name": {
-            "en": "ESP32-S3 DNS Sinkhole Lab",
-            "vi": "Phòng thử chặn DNS cho ESP32-S3"
-          },
-          "desc": {
-            "en": "Ad & tracker blocking for an ESP32-S3 DNS server",
-            "vi": "Chặn quảng cáo, tracker bằng DNS trên ESP32-S3"
-          }
-        },
-        {
-          "id": "srec",
-          "badge": "S19",
-          "name": {
-            "en": "S-Record Inspector",
-            "vi": "Kiểm tra file S-Record"
-          },
-          "desc": {
-            "en": "Check firmware S-record files like a bootloader",
-            "vi": "Kiểm tra file firmware S-record như bootloader"
-          }
-        },
-        {
-          "id": "serial",
-          "badge": "UART",
-          "name": {
-            "en": "Web Serial Console",
-            "vi": "Terminal Web Serial"
-          },
-          "desc": {
-            "en": "UART terminal in the browser",
-            "vi": "Terminal UART ngay trên trình duyệt"
-          }
-        },
-        {
-          "id": "ble",
-          "badge": "BLE",
-          "name": {
-            "en": "BLE GATT Explorer",
-            "vi": "Trình duyệt GATT cho BLE"
-          },
-          "desc": {
-            "en": "Peek into Bluetooth LE gadgets",
-            "vi": "Vọc service của thiết bị Bluetooth LE"
-          }
-        }
-      ]
+      "enabled": false
     },
     "gallery": {
       "enabled": false,

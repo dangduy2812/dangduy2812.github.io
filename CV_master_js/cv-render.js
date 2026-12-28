@@ -49,8 +49,8 @@ function onLanguageChange() {
 function buildNav(sections) {
   const map = [
     ["about", "#info", "nav_about"],
-    ["experience", "#resume", "nav_resume"],
     ["projects", "#projects", "nav_projects"],
+    ["experience", "#resume", "nav_resume"],
     ["publications", "#publications", "nav_publications"],
     ["certificates", "#certs", "nav_certs"],
     ["gallery", "#gallery", "nav_gallery"],
@@ -440,7 +440,7 @@ function renderCV(data, repoFolder) {
 
   document.getElementById("cv-root").innerHTML = html;
   const root = document.getElementById("cv-root");
-  const certs = root.querySelector("#certs");
+  const certs = root.querySelector("#resume");
   if (certs) {
     for (const id of ["projects", "more-projects", "publications"]) {
       const section = root.querySelector(`#${id}`);
