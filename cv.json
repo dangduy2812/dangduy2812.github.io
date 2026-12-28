@@ -19,7 +19,6 @@
     "cvPdf": "CV_Embedded_assets/Nguyen-Phan-DuyDang-Embedded-IoT.pdf"
   },
   "contact": {
-    "github": "https://github.com/dangduy2812",
     "birthYear": 2000,
     "address": {
       "en": "Huynh Tan Phat Street, District 7, Ho Chi Minh City",
@@ -195,7 +194,6 @@
             "ESP32 (ESP-IDF)",
             "Bluetooth Low Energy (GATT)",
             "Qt / QML",
-            "Protocol reverse engineering (BLE, Android APK)",
             "Sensors & IoT monitoring",
             "Power electronics (flyback), MATLAB/Simulink",
             "CMake, Linux"
@@ -410,20 +408,6 @@
             "ADAS",
             "AI / RL"
           ]
-        },
-        {
-          "id": "eink-ble",
-          "name": "BLE E-ink Desk Display (Reverse Engineering)",
-          "desc": {
-            "en": "Reverse-engineered the Bluetooth LE protocol of a commercial e-ink clock (Dialog DA14585) by decompiling its Flutter Android app, then built a Python tool that renders a 212×104 status screen and pushes it to the clock every 5 minutes via a Windows scheduled task. Documented the full command set, OTA flow and a UART ROM-bootloader recovery path.",
-            "vi": "Dịch ngược giao thức Bluetooth LE của một đồng hồ e-ink thương mại (chip Dialog DA14585) bằng cách giải mã app Android viết bằng Flutter, rồi viết công cụ Python vẽ màn hình trạng thái 212×104 và đẩy lên đồng hồ mỗi 5 phút qua Task Scheduler. Ghi lại toàn bộ bảng lệnh, luồng OTA và cách khôi phục firmware qua ROM bootloader UART."
-          },
-          "tech": "Python, bleak (BLE), Pillow, DA14585, Flutter APK decompiling, Windows Task Scheduler",
-          "tags": [
-            "2026",
-            "Personal"
-          ],
-          "repo": "https://github.com/dangduy2812/eink-ble-clock"
         },
         {
           "id": "music-player",
